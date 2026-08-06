@@ -11,7 +11,7 @@
 > [!NOTE]
 > 项目目前处于早期开发阶段，欢迎提出 Issue 与改进建议。
 
-<div align="center">
+<div align="left">
 
 #### TOC
 
